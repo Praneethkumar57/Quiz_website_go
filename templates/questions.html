@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MCQ Test</title>
+</head>
+<body>
+
+<h1>Answer the Questions</h1>
+
+<form action="/form" method="POST">
+
+    {{range .}}
+        <div>
+            <h3>{{.Question}}</h3>
+
+            <input type="radio" name="q{{.Id}}" value="{{.OptionA}}"> {{.OptionA}}<br>
+            <input type="radio" name="q{{.Id}}" value="{{.OptionB}}"> {{.OptionB}}<br>
+            <input type="radio" name="q{{.Id}}" value="{{.OptionC}}"> {{.OptionC}}<br>
+            <input type="radio" name="q{{.Id}}" value="{{.OptionD}}"> {{.OptionD}}<br>
+        </div>
+        <hr>
+    {{end}}
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
